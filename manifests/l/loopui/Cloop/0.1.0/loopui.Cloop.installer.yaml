@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: loopui.Cloop
+PackageVersion: 0.1.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: loopui.Cloop_is1
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rodrigonso/cloop-releases/releases/download/v0.1.0/Cloop-0.1.0-windows-x64-setup.exe
+  InstallerSha256: 0E94A3BEE30656C9CDB10CA8817BE8CA6D79920F09F25F6D9D8A8A9784BBF0FA
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: loopui.Cloop
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: LoopUI
+PackageName: Cloop
+PackageUrl: https://github.com/rodrigonso/cloop-releases
+License: Proprietary
+ShortDescription: Desktop code editor with an integrated terminal and Git support.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
